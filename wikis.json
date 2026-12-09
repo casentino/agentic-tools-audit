@@ -1,0 +1,9 @@
+{
+  "wikis": {
+    "agentic-tools-audit": {
+      "status": "active",
+      "path": ".wiki",
+      "description": "에이전트 도구 감사"
+    }
+  }
+}
