@@ -3,7 +3,7 @@
     "agentic-tools-audit": {
       "status": "active",
       "path": ".wiki",
-      "description": "에이전트 도구 감사"
+      "description": "Claude Code·Codex CLI·Cursor·LangGraph의 확장 방식을 6축 루브릭(발견성·컨텍스트 예산·조합·상태·부작용 통제·관측)으로 비교한 점수표, 도구 간 공통 패턴 카드 4개와 플러그인 개선 백로그, BMAD·Superpowers 감사 메모. Claude Code 플러그인 설계나 에이전트 도구 비교를 물을 때 본다."
     }
   }
 }
